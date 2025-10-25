@@ -1,0 +1,13 @@
+{
+  "batchId": "BATCH001",
+  "tokenId": "1",
+  "contractAddress": "0x1234567890abcdef1234567890abcdef12345678",
+  "image": "ipfs://<batch_image_cid>",
+  "qrCode": "ipfs://<qrcode_cid>",
+  "documentation": "ipfs://<batch_doc_cid>",
+  "manufactureDate": "2025-09-22",
+  "expiryDate": "2027-09-22",
+  "owner": "Manufacturer",
+  "transferHistory": [],
+  "authenticityStatus": "Verified"
+}
